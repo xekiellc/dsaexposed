@@ -619,5 +619,69 @@
     "sourceUrl": "https://www.breitbart.com/entertainment/2026/12/02/r-e-m-singer-michael-stipe-praises-far-left-democrats-socialists-as-bright-lights-its-thrilling-to-me/",
     "sourceName": "Breitbart News",
     "addedAt": "2026-12-04T16:47:40.734Z"
+  },
+  {
+    "id": "julia-salazar",
+    "name": "Julia Salazar",
+    "district": "N/A",
+    "state": "New York",
+    "office": "State Senator",
+    "party": "Democrat",
+    "dsa_status": "DSA Member",
+    "priority": "high",
+    "photo": "",
+    "profile_url": "/reps/profiles/julia-salazar.html",
+    "tags": [
+      "DSA Member",
+      "New York State Senator"
+    ],
+    "pillars": {
+      "words": false,
+      "funding": false,
+      "support": true,
+      "networks": false
+    },
+    "statements": [],
+    "votes": [],
+    "funding": [],
+    "networks": [
+      "DSA National"
+    ],
+    "record_summary": "State Sen. Julia Salazar is identified as a DSA state senator involved in talks regarding the selection of the next state Senate Majority Leader.",
+    "sourceUrl": "https://nypost.com/2026/12/03/us-news/mamdani-flip-flops-in-push-for-new-nys-senate-boss-as-meddling-backfires-sources/",
+    "sourceName": "New York Post",
+    "addedAt": "2026-12-04T20:47:28.134Z"
+  },
+  {
+    "id": "jamaal-bailey",
+    "name": "Jamaal Bailey",
+    "district": "N/A",
+    "state": "New York",
+    "office": "State Senator",
+    "party": "Democrat",
+    "dsa_status": "DSA Endorsed",
+    "priority": "high",
+    "photo": "",
+    "profile_url": "/reps/profiles/jamaal-bailey.html",
+    "tags": [
+      "New York State Senator",
+      "Bronx"
+    ],
+    "pillars": {
+      "words": false,
+      "funding": false,
+      "support": true,
+      "networks": false
+    },
+    "statements": [],
+    "votes": [],
+    "funding": [],
+    "networks": [
+      "DSA National"
+    ],
+    "record_summary": "State Sen. Jamaal Bailey from the Bronx was involved in talks regarding the selection of the next state Senate Majority Leader.",
+    "sourceUrl": "https://nypost.com/2026/12/03/us-news/mamdani-flip-flops-in-push-for-new-nys-senate-boss-as-meddling-backfires-sources/",
+    "sourceName": "New York Post",
+    "addedAt": "2026-12-04T20:47:28.134Z"
   }
 ]
