@@ -547,5 +547,77 @@
     "record_summary": "Referenced in a Tom Cotton post as wanting to \"defund the ICE\" in Michigan.",
     "sourceUrl": null,
     "sourceName": "Tom Cotton (@TomCottonAR) on X"
+  },
+  {
+    "id": "jason-chavez",
+    "name": "Jason Chavez",
+    "district": "N/A",
+    "state": "Minnesota",
+    "office": "Minneapolis City Councilman",
+    "party": "Democrat",
+    "dsa_status": "DSA Endorsed",
+    "priority": "high",
+    "photo": "",
+    "profile_url": "/reps/profiles/jason-chavez.html",
+    "tags": [
+      "DSA Endorsed",
+      "Healthcare Access",
+      "Immigrant Rights"
+    ],
+    "pillars": {
+      "words": true,
+      "funding": false,
+      "support": true,
+      "networks": true
+    },
+    "statements": [
+      {
+        "quote": "biggest priority",
+        "source": "New York Post",
+        "date": "2026-12-03",
+        "url": "https://nypost.com/2026/12/03/us-news/dem-minneapolis-politician-declares-his-biggest-priority-is-restoring-taxpayer-funded-health-coverage-for-illegal-migrants/"
+      }
+    ],
+    "votes": [],
+    "funding": [],
+    "networks": [
+      "Minnesota Democratic Socialists of America"
+    ],
+    "record_summary": "Jason Chavez, a Minneapolis councilman backed by the Minnesota Democratic Socialists of America, declared that his biggest priority for next year is getting illegal migrants back on the state's taxpayer-funded health insurance program.",
+    "sourceUrl": "https://nypost.com/2026/12/03/us-news/dem-minneapolis-politician-declares-his-biggest-priority-is-restoring-taxpayer-funded-health-coverage-for-illegal-migrants/",
+    "sourceName": "New York Post",
+    "addedAt": "2026-12-04T16:47:40.734Z"
+  },
+  {
+    "id": "james-talarico",
+    "name": "James Talarico",
+    "district": "N/A",
+    "state": "Texas",
+    "office": "N/A",
+    "party": "Democrat",
+    "dsa_status": "DSA Endorsed",
+    "priority": "high",
+    "photo": "",
+    "profile_url": "/reps/profiles/james-talarico.html",
+    "tags": [
+      "DSA Endorsed",
+      "Socialist"
+    ],
+    "pillars": {
+      "words": false,
+      "funding": false,
+      "support": true,
+      "networks": false
+    },
+    "statements": [],
+    "votes": [],
+    "funding": [],
+    "networks": [
+      "DSA National"
+    ],
+    "record_summary": "James Talarico was mentioned by R.E.M. singer Michael Stipe as a socialist who won election in the 2026 midterms.",
+    "sourceUrl": "https://www.breitbart.com/entertainment/2026/12/02/r-e-m-singer-michael-stipe-praises-far-left-democrats-socialists-as-bright-lights-its-thrilling-to-me/",
+    "sourceName": "Breitbart News",
+    "addedAt": "2026-12-04T16:47:40.734Z"
   }
 ]
