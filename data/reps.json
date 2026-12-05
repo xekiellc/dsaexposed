@@ -683,5 +683,38 @@
     "sourceUrl": "https://nypost.com/2026/12/03/us-news/mamdani-flip-flops-in-push-for-new-nys-senate-boss-as-meddling-backfires-sources/",
     "sourceName": "New York Post",
     "addedAt": "2026-12-04T20:47:28.134Z"
+  },
+  {
+    "id": "ahmed-moor",
+    "name": "Ahmed Moor",
+    "district": "N/A",
+    "state": "Pennsylvania",
+    "office": "Candidate for U.S. Senate",
+    "party": "Democrat",
+    "dsa_status": "DSA Member",
+    "priority": "critical",
+    "photo": "",
+    "profile_url": "/reps/profiles/ahmed-moor.html",
+    "tags": [
+      "DSA Member",
+      "Anti-Israel",
+      "2028 Senate Primary"
+    ],
+    "pillars": {
+      "words": false,
+      "funding": false,
+      "support": true,
+      "networks": true
+    },
+    "statements": [],
+    "votes": [],
+    "funding": [],
+    "networks": [
+      "Democratic Socialists of America"
+    ],
+    "record_summary": "Ahmed Moor, a Palestinian-born DSA member, is challenging Sen. John Fetterman in the 2028 Democratic Senate primary and served on the advisory board of an anti-Israel group that promoted an 'economic blockade.'",
+    "sourceUrl": "https://biztoc.com/x/9f9f1daef6a6aa06",
+    "sourceName": "Biztoc.com",
+    "addedAt": "2026-12-05T20:47:49.387Z"
   }
 ]
