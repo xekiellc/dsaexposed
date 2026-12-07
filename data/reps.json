@@ -716,5 +716,37 @@
     "sourceUrl": "https://biztoc.com/x/9f9f1daef6a6aa06",
     "sourceName": "Biztoc.com",
     "addedAt": "2026-12-05T20:47:49.387Z"
+  },
+  {
+    "id": "unknown",
+    "name": "Unknown",
+    "district": "N/A",
+    "state": "New York",
+    "office": "Candidate for NYC DSA Party leadership",
+    "party": "Democrat",
+    "dsa_status": "DSA Member",
+    "priority": "high",
+    "photo": "",
+    "profile_url": "/reps/profiles/unknown.html",
+    "tags": [
+      "DSA Member",
+      "NYC DSA leadership candidate"
+    ],
+    "pillars": {
+      "words": false,
+      "funding": false,
+      "support": true,
+      "networks": true
+    },
+    "statements": [],
+    "votes": [],
+    "funding": [],
+    "networks": [
+      "DSA"
+    ],
+    "record_summary": "An astrologer and tarot card reader is vying to lead New York City's DSA chapter and has made comparisons between Hamas and Native Americans.",
+    "sourceUrl": "https://nypost.com/2026/12/05/us-news/astrologer-and-tarot-card-reader-who-compared-hamas-to-native-americans-vying-to-lead-nycs-dsa-party/",
+    "sourceName": "New York Post",
+    "addedAt": "2026-12-07T08:47:48.367Z"
   }
 ]
