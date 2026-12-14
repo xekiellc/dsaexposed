@@ -748,5 +748,69 @@
     "sourceUrl": "https://nypost.com/2026/12/05/us-news/astrologer-and-tarot-card-reader-who-compared-hamas-to-native-americans-vying-to-lead-nycs-dsa-party/",
     "sourceName": "New York Post",
     "addedAt": "2026-12-07T08:47:48.367Z"
+  },
+  {
+    "id": "nithya-raman",
+    "name": "Nithya Raman",
+    "district": "N/A",
+    "state": "California",
+    "office": "Los Angeles City Official",
+    "party": "Democrat",
+    "dsa_status": "DSA Member",
+    "priority": "high",
+    "photo": "",
+    "profile_url": "/reps/profiles/nithya-raman.html",
+    "tags": [
+      "DSA Member",
+      "Los Angeles Politics"
+    ],
+    "pillars": {
+      "words": false,
+      "funding": false,
+      "support": true,
+      "networks": true
+    },
+    "statements": [],
+    "votes": [],
+    "funding": [],
+    "networks": [
+      "DSA"
+    ],
+    "record_summary": "Nithya Raman takes oath of office in Los Angeles. The article notes she was elected with DSA support and references her as affiliated with the Democratic Socialists of America.",
+    "sourceUrl": "https://nypost.com/2026/12/12/opinion/nithya-raman-takes-over-a-city-in-crisis-heres-how-shell-be-judged/",
+    "sourceName": "New York Post",
+    "addedAt": "2026-12-14T12:46:15.282Z"
+  },
+  {
+    "id": "gustavo-gordillo",
+    "name": "Gustavo Gordillo",
+    "district": "N/A",
+    "state": "New York",
+    "office": "NYC DSA Co-Chair",
+    "party": "Democrat",
+    "dsa_status": "DSA Member",
+    "priority": "high",
+    "photo": "",
+    "profile_url": "/reps/profiles/gustavo-gordillo.html",
+    "tags": [
+      "DSA Leader",
+      "NYC DSA Co-Chair"
+    ],
+    "pillars": {
+      "words": false,
+      "funding": false,
+      "support": true,
+      "networks": true
+    },
+    "statements": [],
+    "votes": [],
+    "funding": [],
+    "networks": [
+      "NYC DSA"
+    ],
+    "record_summary": "Gustavo Gordillo, NYC DSA co-chair, receives endorsement from AOC for re-election amid scrutiny over his background and housing history.",
+    "sourceUrl": "https://nypost.com/2026/12/12/us-news/nyc-dsa-boss-gustavo-gordillo-gets-endorsement-from-aoc/",
+    "sourceName": "New York Post",
+    "addedAt": "2026-12-14T12:46:15.282Z"
   }
 ]
