@@ -812,5 +812,38 @@
     "sourceUrl": "https://nypost.com/2026/12/12/us-news/nyc-dsa-boss-gustavo-gordillo-gets-endorsement-from-aoc/",
     "sourceName": "New York Post",
     "addedAt": "2026-12-14T12:46:15.282Z"
+  },
+  {
+    "id": "nolan-southerland",
+    "name": "Nolan Southerland",
+    "district": "N/A",
+    "state": "California",
+    "office": "Burbank City Councilmember",
+    "party": "Democrat",
+    "dsa_status": "DSA Member",
+    "priority": "high",
+    "photo": "",
+    "profile_url": "/reps/profiles/nolan-southerland.html",
+    "tags": [
+      "DSA Member",
+      "City Council",
+      "Burbank"
+    ],
+    "pillars": {
+      "words": false,
+      "funding": false,
+      "support": true,
+      "networks": false
+    },
+    "statements": [],
+    "votes": [],
+    "funding": [],
+    "networks": [
+      "DSA National"
+    ],
+    "record_summary": "Newly sworn-in Burbank City Councilmember Nolan Southerland, a democratic socialist, faced backlash after remaining seated during the Pledge of Allegiance at his first council meeting.",
+    "sourceUrl": "https://www.foxnews.com/politics/socialist-councilman-fire-pledge-allegiance-move-taking-office-just-beginning",
+    "sourceName": "Fox News",
+    "addedAt": "2026-12-18T00:45:59.327Z"
   }
 ]
