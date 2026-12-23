@@ -941,5 +941,37 @@
     "sourceUrl": "https://www.thegatewaypundit.com/2026/12/colombian-immigrant-business-owner-blasts-new-socialist-burbank/",
     "sourceName": "Thegatewaypundit.com",
     "addedAt": "2026-12-22T18:46:08.260Z"
+  },
+  {
+    "id": "kathy-hochul",
+    "name": "Kathy Hochul",
+    "district": "N/A",
+    "state": "New York",
+    "office": "Governor",
+    "party": "Democrat",
+    "dsa_status": "DSA Endorsed",
+    "priority": "critical",
+    "photo": "",
+    "profile_url": "/reps/profiles/kathy-hochul.html",
+    "tags": [
+      "Trump administration cooperation",
+      "Subway crime policy"
+    ],
+    "pillars": {
+      "words": false,
+      "funding": false,
+      "support": true,
+      "networks": false
+    },
+    "statements": [],
+    "votes": [],
+    "funding": [],
+    "networks": [
+      "DSA National"
+    ],
+    "record_summary": "Governor Kathy Hochul partnered with the Trump administration on targeting repeat subway offenders, drawing criticism from the DSA for mass incarceration concerns.",
+    "sourceUrl": "https://www.foxnews.com/politics/dsa-breaks-mamdani-teaming-fascist-trump-tackle-subway-crime-cites-mass-incarceration",
+    "sourceName": "Fox News",
+    "addedAt": "2026-12-23T00:46:01.804Z"
   }
 ]
