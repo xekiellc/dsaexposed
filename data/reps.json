@@ -973,5 +973,39 @@
     "sourceUrl": "https://www.foxnews.com/politics/dsa-breaks-mamdani-teaming-fascist-trump-tackle-subway-crime-cites-mass-incarceration",
     "sourceName": "Fox News",
     "addedAt": "2026-12-23T00:46:01.804Z"
+  },
+  {
+    "id": "neville-roy-singham",
+    "name": "Neville Roy Singham",
+    "district": "N/A",
+    "state": "N/A",
+    "office": "Major Donor/Activist Network Leader",
+    "party": "Democrat",
+    "dsa_status": "DSA Endorsed",
+    "priority": "high",
+    "photo": "",
+    "profile_url": "/reps/profiles/neville-roy-singham.html",
+    "tags": [
+      "DSA-backed",
+      "Anti-war spending",
+      "Progressive donor network"
+    ],
+    "pillars": {
+      "words": false,
+      "funding": false,
+      "support": true,
+      "networks": true
+    },
+    "statements": [],
+    "votes": [],
+    "funding": [],
+    "networks": [
+      "CodePink",
+      "Singham-linked groups"
+    ],
+    "record_summary": "Neville Roy Singham leads a network of groups including CodePink planning Capitol Hill protests as DSA-backed progressive lawmakers enter Congress, focusing on pressuring lawmakers on war spending.",
+    "sourceUrl": "https://www.foxnews.com/politics/singham-linked-groups-plot-day-one-capitol-hill-protests-dsa-backed-flank-enters-democratic-congress",
+    "sourceName": "Fox News",
+    "addedAt": "2026-12-24T00:45:55.976Z"
   }
 ]
